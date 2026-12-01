@@ -26,6 +26,24 @@
 
 export const ARTIFACTS = [
   {
+    id: 'icl-without-feature-learning',
+    kind: 'paper',
+    title: "You Don't Need Feature Learning to Do In-Context Learning",
+    authors: [{ id: 'jturnbull' }, { id: 'jsimon' }],
+    year: 2026,
+    venue: '',
+    links: [{ type: 'arXiv', url: 'https://arxiv.org/abs/2611.13431' }],
+  },
+  {
+    id: 'feature-ode-shallow-mlps',
+    kind: 'paper',
+    title: 'A "feature ODE" describing the learning behavior of shallow MLPs on simple functions',
+    authors: [{ id: 'jturnbull' }, { id: 'bottlik' }, { id: 'jsimon' }],
+    year: 2026,
+    venue: 'HiLD Workshop, ICML 2026',
+    links: [{ type: 'arXiv', url: 'https://arxiv.org/abs/2610.25652' }],
+  },
+  {
     id: 'muon-balanced-solutions',
     kind: 'paper',
     title: 'Muon learns balanced solutions in matrix factorization without slow saddle-to-saddle dynamics',
